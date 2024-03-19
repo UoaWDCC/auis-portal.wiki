@@ -6,6 +6,7 @@ _This page contains an explanation for, and information about, all the code with
 - Firebase for authentication: It is safe and secure authentication and allows Gmail account login
 - TailwindCSS and Material UI for Front-End: For easier UI/UX development experience 
 - Stripe JS for payments: Safe and Secure payments
+- Jest: Testing
 
 ## Template for all code files
 
