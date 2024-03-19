@@ -1,4 +1,3 @@
-# Home Page
 _This wiki contains all the documentation required for this project!_
 
 ### Client - AUIS
