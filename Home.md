@@ -13,5 +13,6 @@ They have asked WDCC to build a website to solve their current problems.
 
 - Gury Singh - (https://github.com/gmat224) - Tech Lead
 - Amit - (insert github link) - Project Manager
+- {everyone to add names here}
 
 
