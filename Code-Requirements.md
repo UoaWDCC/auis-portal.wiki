@@ -1,5 +1,9 @@
 # Code Quality
-Code quality is essential for this project, as the people using it wouldn't have worked on it. Hundreds of people will use this website and the people who will continue working or maintaining it won't be the same people who designed it. We need to maintain a high code quality level to ensure this website is easy to work on.
+Code quality is essential for this project, as the people using it wouldn't have worked on it. Hundreds of people will use this website, and the people who will continue working or maintaining it will be different from the people who designed it. We must maintain a high code quality level to ensure this website is easy to work on.
+
+## Responsive Design
+
+We aim for a "Mobile-first" approach, meaning that all our UI/UX will be designed for mobile first, then desktop. We expect that when developing each page, resizability is taken into account and tested to make sure it is usable for both mobile and desktop. 
 
 ## Naming Conventions
 
@@ -40,4 +44,11 @@ WIP
 - Make sure API keys are hidden
 - Make sure that passwords and banking information is transported safely (Firebase and Stripe JS should handle most of it)
 - Before pushing any password collection or payment information to main branch, it must be approved by two experienced people to make sure that information is handled securely. 
+
+## Accessability
+
+- Make sure images have alt text for screen readers
+- Make sure that all text and backgrounds they are placed on have a high contrast ratio for readability for people with colour blindness
+- Make sure all text is at least 16px
+- Make sure all images have a fallback
 
