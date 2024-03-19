@@ -1,6 +1,6 @@
 _This wiki contains all the documentation required for this project!_
 
-## Client - AUIS
+# Client - AUIS
 
 AUIS, Auckland University Indian Society, is a cultural club at the University of Auckland. They carry out events throughout the year such as mixers, stien, balls, dance workshops, meet-ups and much more!
 They have asked WDCC to build a website to solve their current problems.
@@ -9,7 +9,7 @@ They have asked WDCC to build a website to solve their current problems.
 - They have just acquired sponsors that they would like to show off to all their members and non-members
 - They need a place to post information about their club and the amazing events they host
 
-## AUIS - WDCC Team
+# AUIS - WDCC Team
 
 - Gury Singh - (https://github.com/gmat224) - Tech Lead
 - Amit - (insert github link) - Project Manager
