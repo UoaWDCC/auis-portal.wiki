@@ -1,5 +1,5 @@
 # Quick reference links
-- FIGMA: https://www.figma.com/file/GmEo3klbrlaGl2SzMpYAaZ/AUIS-Website?type=design&node-id=0%3A1&mode=design&t=96xYaGven6W21aUE-1
+- [FIGMA](https://www.figma.com/file/GmEo3klbrlaGl2SzMpYAaZ/AUIS-Website?type=design&node-id=0%3A1&mode=design&t=96xYaGven6W21aUE-1)
 
 # Resources
 - Learn React: https://react.dev/learn
