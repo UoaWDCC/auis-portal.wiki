@@ -10,10 +10,10 @@ _This page contains an explanation for, and information about, all the code with
 ## Template for all code files
 
 ### NAME OF FILE
-**Purpose of Code:** {Enter the purpose of this file}
-**Design Decisions:** {short paragraph or a sentence explaining why you chose to carry out the task this way}
-**Explanation:** {Explain how this code works; do not copy over comments, only add information that cannot be figured out through comments}
-**Possible Improvements:** {If you can think of any, please list}
+- **Purpose of Code:** {Enter the purpose of this file}
+- **Design Decisions:** {short paragraph or a sentence explaining why you chose to carry out the task this way}
+- **Explanation:** {Explain how this code works; do not copy over comments, only add information that cannot be figured out through comments}
+- **Possible Improvements:** {If you can think of any, please list}
 
 ## Code documentation
 
