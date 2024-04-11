@@ -3,8 +3,8 @@ _This page contains an explanation for, and information about, all the code with
 
 ## High-Level Design Decisions
 - We are using the MERN stack for this project: It is a modern stack with lots of documentation, our team members have experience using it, and it has many libraries if we require them. 
-- Firebase for authentication: It is safe and secure authentication and allows Gmail account login
-- TailwindCSS and Material UI for Front-End: For easier UI/UX development experience 
+- Authentication: TBD
+- TailwindCSS: For easier UI/UX development experience 
 - Stripe JS for payments: Safe and Secure payments
 - Jest: Testing
 
