@@ -7,6 +7,13 @@ We aim for a "Mobile-first" approach, meaning that all our UI/UX will be designe
 
 ## Naming Conventions
 
+## GitHub Branches
+Branches should follow this naming convention: author/category/issue number/issue name
+author = your name
+category = feature or test or bugfix or document
+issue number = issue number that you have been assigned
+issue name = name of issue you have been assigned
+
 ### General Naming Information
 
 - Please use descriptive names
