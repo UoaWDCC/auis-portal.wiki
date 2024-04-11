@@ -45,7 +45,6 @@ issue name = name of issue you have been assigned
 
 ## Cyber Security
 
-WIP
 - Make sure API keys are hidden
 - Make sure that passwords and banking information is transported safely (Firebase and Stripe JS should handle most of it)
 - Before pushing any password collection or payment information to main branch, it must be approved by two experienced people to make sure that information is handled securely. 
