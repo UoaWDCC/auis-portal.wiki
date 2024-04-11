@@ -40,10 +40,8 @@ issue name = name of issue you have been assigned
 
 ## Testing Conventions
 
-WIP
 - Create unit tests for each page as you work on it; make sure all tests pass. 
 - Integration tests to be created for workflows 
-- No need to test Material UI components (they should be working "out of the box")
 
 ## Cyber Security
 
