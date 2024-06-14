@@ -21,3 +21,19 @@ Our project is split into four folders
 - docker-compose.yml: File that is used to create a docker container
 
 ## 
+- config folder:
+  - admin.js: config file
+  - api.js: config file
+  - database.js: config file
+  - middleware.js: config file
+  - plugins.js: config file (GraphQL added)
+  - server.js: config file
+- database
+  - migrations: This is where the migrated database information is stored
+- public: this is where uploaded content is saved (robot.txt file can be ignored)
+- src: this is where scemas for content being stored is saved, this can be ingored as it is auto generated
+- types
+  - generated: config files
+- README.md: information on how to run Strapi locally
+Rest of the files are either for staging, or config
+
