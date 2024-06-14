@@ -20,7 +20,7 @@ Our project is split into four folders
 - fly.toml: Used for hosting on our WDCC Fly server
 - docker-compose.yml: File that is used to create a docker container
 
-## 
+## Strapi
 - config folder:
   - admin.js: config file
   - api.js: config file
@@ -37,3 +37,8 @@ Our project is split into four folders
 - README.md: information on how to run Strapi locally
 Rest of the files are either for staging, or config
 
+## API
+- TODO (WIP and things are changing a lot)
+
+## Web
+- TODO (WIP and things are changing a lot)
