@@ -16,4 +16,8 @@ Our project is split into four folders
 - Strapi: Content Management System (CMS)
 
 ## Database
+- README.md: instructions for running database
+- fly.toml: Used for hosting on our WDCC Fly server
+- docker-compose.yml: File that is used to create a docker container
 
+## 
