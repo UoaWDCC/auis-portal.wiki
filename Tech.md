@@ -24,7 +24,15 @@ We need to install a few programs before we can get started. Here are the links 
 1. Install all required programs
 2. Open a terminal and navigate to where you would like to save the files, using the command `cd "{directory where you want to save the files}"`
 3. Clone the repository using `git clone https://github.com/UoaWDCC/auis-portal.git`
-4. Navigate to correct directory by typing `cd auis-portal`
+4. Navigate to correct directory by typing `cd auis-portal` (we will require four terminals open in this directory, for the rest of this guide I will label them Terminal 1-4)
+5. Open Docker
+6. In Terminal 1 run the following commands `cd database`, `docker compose up` this will turn on the docker container. In Docker you should be able to see the container running.
+7. In Terminal 2 run the following commands `cd strapi`, `yarn`, `yarn develop` then click the link in terminal to go to the strapi page
+8. Create an account, this is local, so don't need to worry too much. Next time you run it, you can use it to login locally. You can now add data and remove data from the CMS, add types and make other modifications
+9. On Strapi, click "Settings" on the sidebar, click "Roles" under "User & Permission Plugin" under "Authenticated" click the edit button and enable the permission required. This allows the admin user that you are logged in as, to make modifications to those certain areas. This needs to be done everytime a new account is created or a new field is added - this is mostly relevant to the backend team
+10. In Terminal 3 run the following commands `cd api`, ``
+
+
 
 For TailwindCSS, on VS Code install the extension TailwindCSS Intellisense
 
