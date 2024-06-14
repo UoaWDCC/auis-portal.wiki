@@ -1,7 +1,11 @@
 # Milstones
 
 ## Milestone 1
-- All member and non-member pages front-end done
+### Tasks to be completed
+- All member and non-member pages front-end
+- Learn the admin side of things
+- Add names to the readme
+### Tasks complete
 - Learn the admin side of things
 - Add names to the readme
 
@@ -20,7 +24,7 @@
 A sprint is a set period of time during which specific work has to be complete. A user story is used for a sprint per person. Each user story issue has all the relevant information required for that feature.
 An Epic is a collection of tasks that overarch a large feature. 
 ## Meetings
-We will have meetings per fortnightly cycle (2 weeks). Times will  be listed soon
+We will have meetings per fortnightly cycle (2 weeks).
 
 Week 1:
 
