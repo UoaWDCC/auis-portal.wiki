@@ -19,8 +19,12 @@ We need to install a few programs before we can get started. Here are the links 
 - [Git](https://git-scm.com/downloads)
 - [GitHub Desktop](https://desktop.github.com/) - recommended but not required
 - [VS Code](https://code.visualstudio.com/) - recommended IDE
+- If you have PGAdmin installed, it can cause problems, troubleshooting information bellow
 
-TBD
+1. Install all required programs
+2. Open a terminal and navigate to where you would like to save the files, using the command `cd "{directory where you want to save the files}"`
+3. Clone the repository using `git clone https://github.com/UoaWDCC/auis-portal.git`
+4. Navigate to correct directory by typing `cd auis-portal`
 
 For TailwindCSS, on VS Code install the extension TailwindCSS Intellisense
 
