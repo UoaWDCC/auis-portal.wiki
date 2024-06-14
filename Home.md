@@ -11,7 +11,14 @@ They have asked WDCC to build a website to solve their current problems.
 
 # AUIS - WDCC Team
 
-- Gury Singh - (https://github.com/gmat224) - Tech Lead/Project Manager
-- {everyone add your names here pls}
-
-
+- Gury Singh - (https://github.com/gmat224) - Project Manager
+- Devesh Duptala - (https://github.com/duptala) - Tech Lead
+- Harsheel Singh - (https://github.com/Harsheel12)
+- Naren Rohan - (https://github.com/nroh555)
+- Karmveer Singh (https://github.com/Karmveer27)
+- Tarun (https://github.com/Ratchet7x5)
+- Chalisa (https://github.com/cbon848)
+- Emma (https://github.com/emm4chen)
+- Diya (https://github.com/dkur670)
+- Nick (https://github.com/nlia656)
+- Sai (https://github.com/saikam2003)
